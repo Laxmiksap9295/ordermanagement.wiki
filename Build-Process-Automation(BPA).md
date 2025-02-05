@@ -13,7 +13,7 @@
 5. **Create a Decision.**
 [Create a Decision](https://developers.sap.com/tutorials/spa-create-decision.html)
 
-6. ** Create a Process Visibility Scenario.**
+6. **Create a Process Visibility Scenario.**
 [Create a Process Visibility Scenario](https://developers.sap.com/tutorials/spa-create-process-visibility.html)
 
 7. **Run the Process With an Automation.**
