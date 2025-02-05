@@ -4,7 +4,7 @@
 2. **Integrate an SAP UI5 Task in a Business Process.**
 [Integrate an SAP UI5 Task in a Business Process](https://developers.sap.com/tutorials/spa-integrate-sapui5-task-process.html)
 
-3. ** Configure SAP Build Work Zone, Standard Edition.**
+3. **Configure SAP Build Work Zone, Standard Edition.**
 [Configure SAP Build Work Zone, Standard Edition](https://developers.sap.com/tutorials/spa-configure-workzone.html)
 
 4. **Create an Automation to Extract Data.**
@@ -19,7 +19,7 @@
 7. **Run the Process With an Automation.**
 [Run the Process With an Automation](https://developers.sap.com/tutorials/spa-run-process-automation-decision.html)
 
-8. ** Run a Business Process From the Business Site.**
+8. **Run a Business Process From the Business Site.**
 [Run a Business Process From the Business Site](https://developers.sap.com/tutorials/spa-run-business-process-business-site.html)
 
 
